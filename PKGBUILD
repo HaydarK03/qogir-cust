@@ -1,5 +1,5 @@
 
-# Maintainer: Radova Core Team
+# Maintainer: Muhammad Haydar Ilham Kamil <kamil@radova.org>
 
 _pkgname="Qogir-icon-theme"
 _pkgver="2025-02-15"
@@ -23,7 +23,7 @@ sha256sums=(
     'b0d07cad5601e0341a53a62df0ed111823b75fc38741d435486620a59fb239ee'
 )
 
-validpgpkeys=('7581E1F575145315252F2351A256F49F490C30E1')
+validpgpkeys=('7581E1F575145315252F2351A256F49F490C30E1') # haydar private key
 
 options=('!strip')
 
