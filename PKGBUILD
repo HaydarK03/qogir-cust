@@ -4,7 +4,7 @@
 _pkgname="Qogir-icon-theme"
 _pkgver="2025-02-15"
 
-pkgname="radova-qogir"
+pkgname="qogir"
 pkgver="${_pkgver//-/.}"
 pkgrel=1
 
