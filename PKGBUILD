@@ -23,6 +23,8 @@ sha256sums=(
     'b0d07cad5601e0341a53a62df0ed111823b75fc38741d435486620a59fb239ee'
 )
 
+validpgpkeys=('7581E1F575145315252F2351A256F49F490C30E1')
+
 options=('!strip')
 
 package() {
